@@ -1,13 +1,13 @@
 // app/page.tsx
 "use client";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import Navbar from "@/components/Navbar";
 import { projects } from "@/data/projects";
 import ProjectCard from "@/components/ProjectCard";
 
 export default function Home() {
   // Variantes para orquestrar a entrada dos elementos (Stagger Children)
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -18,7 +18,7 @@ export default function Home() {
     },
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: { 
       opacity: 1, 
@@ -49,16 +49,16 @@ export default function Home() {
         </div>
 
         <h1 className="text-[15vw] md:text-[160px] leading-[0.8] font-black text-black tracking-tighter text-center">
-          LARI<span className="text-[#ff0080]">.</span>N<span className="text-[#ff0080]">.</span>
+          LARI<span className="text-[#AAC83C]">.</span>N<span className="text-[#AAC83C]">.</span>
         </h1>
 
         <div className="mt-12 flex flex-col md:flex-row gap-8 items-center text-center md:text-left">
           <div className="max-w-sm">
             <p className="text-black font-medium leading-relaxed font-mono text-sm">
-              Software Engineer at <span className="font-bold border-b-2 border-[#ff0080]">Oracle Brazil</span>.
+              Software Engineer at <span className="font-bold border-b-2 border-[#AAC83C]">Oracle Brazil</span>.
               Working with high-availability systems and supporting the migration of large clients from on-premises to the cloud.
             </p>
-            <p className="mt-2 text-[10px] font-mono text-[#ff0080] font-bold italic">
+            <p className="mt-2 text-[10px] font-mono text-[#AAC83C] font-bold italic">
               Leading clients literally to the clouds
             </p>
           </div>
@@ -78,7 +78,7 @@ export default function Home() {
         className="mt-40 w-full max-w-5xl border-t-2 border-black pt-12"
       >
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-          <div className="md:col-span-4 text-[10px] font-black uppercase tracking-widest text-[#ff0080]">
+          <div className="md:col-span-4 text-[10px] font-black uppercase tracking-widest text-[#AAC83C]">
             01 // Engineering_Philosophy
           </div>
 
