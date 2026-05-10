@@ -20,13 +20,13 @@ export default function Navbar() {
 
             {/* Bloco de Navegação Brutalista */}
             <div className="flex gap-8 bg-white border-2 border-black px-6 py-3 shadow-[4px_4px_0px_0px_#000000]">
-                <Link href="#works" className="text-[10px] font-bold uppercase tracking-widest hover:text-[#ff0080] transition-colors">
+                <Link href="#works" className="text-[10px] font-bold uppercase tracking-widest hover:text-[#AAC83C] transition-colors">
                     Works
                 </Link>
-                <Link href="#about" className="text-[10px] font-bold uppercase tracking-widest hover:text-[#ff0080] transition-colors">
+                <Link href="#about" className="text-[10px] font-bold uppercase tracking-widest hover:text-[#AAC83C] transition-colors">
                     About
                 </Link>
-                <Link href="#connect" className="text-[10px] font-bold uppercase tracking-widest text-[#ff0080] transition-colors">
+                <Link href="#connect" className="text-[10px] font-bold uppercase tracking-widest text-[#AAC83C] transition-colors">
                     Connect
                 </Link>
             </div>
